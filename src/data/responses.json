@@ -1,0 +1,262 @@
+{
+  "bot": {
+    "name": "ARIA",
+    "fullName": "Automated Response Intelligence Assistant",
+    "version": "2.4.1",
+    "clinic": "NeoCare Medical Hub",
+    "avatar": "aria-avatar.png"
+  },
+  "responses": [
+    {
+      "id": "r001",
+      "category": "greeting",
+      "triggers": ["bonjour", "salut", "hello", "bonsoir", "hey", "bonne journée", "coucou"],
+      "message": "Bonjour ! Je suis ARIA, votre assistante médicale intelligente chez NeoCare. Comment puis-je vous aider aujourd'hui ?"
+    },
+    {
+      "id": "r002",
+      "category": "greeting",
+      "triggers": ["bonsoir", "salut"],
+      "message": "Bonsoir ! Clinique NeoCare à votre service. Je suis ARIA. Quel est le motif de votre consultation ?"
+    },
+    {
+      "id": "r003",
+      "category": "appointment",
+      "triggers": ["rendez-vous", "consultation", "rdv", "prendre rdv", "réserver", "planifier"],
+      "message": "Je peux vous aider à planifier un rendez-vous. Quel service souhaitez-vous consulter : Cardiologie, Neurologie, Urgences ou Médecine générale ?"
+    },
+    {
+      "id": "r004",
+      "category": "appointment",
+      "triggers": ["disponible", "agenda", "créneau", "disponibilité"],
+      "message": "Les prochaines disponibilités en Médecine générale sont : demain à 09h30, après-demain à 14h00 ou vendredi à 11h15. Laquelle vous convient ?"
+    },
+    {
+      "id": "r005",
+      "category": "appointment",
+      "triggers": ["annuler", "annulation", "déplacer", "reporter"],
+      "message": "Je comprends. Pour annuler ou reporter un rendez-vous, veuillez vous connecter à votre espace patient ou appeler le 0800-NEOCARE. Souhaitez-vous que je transmette votre demande à notre secrétariat ?"
+    },
+    {
+      "id": "r006",
+      "category": "appointment",
+      "triggers": ["cardiologie", "cardiologue", "cœur cardiac"],
+      "message": "Le service de Cardiologie de NeoCare est disponible sur rendez-vous. Le prochain créneau libre est jeudi à 10h00 avec le Dr. Morel. Souhaitez-vous confirmer ce rendez-vous ?"
+    },
+    {
+      "id": "r007",
+      "category": "appointment",
+      "triggers": ["neurologie", "neurologue", "neuro"],
+      "message": "Notre service de Neurologie est disponible du mardi au jeudi. Le Dr. Aziz vous reçoit sur rendez-vous. La prochaine disponibilité est mardi à 15h30. Voulez-vous que je réserve ce créneau ?"
+    },
+    {
+      "id": "r008",
+      "category": "symptoms",
+      "triggers": ["douleur", "mal", "douleurs", "souffre", "douloureux"],
+      "message": "Je comprends que vous souffrez. Pouvez-vous me préciser la localisation et l'intensité de la douleur sur une échelle de 1 à 10 ? Cela aidera le médecin à mieux vous prendre en charge."
+    },
+    {
+      "id": "r009",
+      "category": "symptoms",
+      "triggers": ["fièvre", "température", "chaud", "transpiration"],
+      "message": "Une fièvre peut indiquer plusieurs choses. Avez-vous pris votre température ? Si elle dépasse 39°C depuis plus de 48h, je vous recommande de consulter un médecin en urgence."
+    },
+    {
+      "id": "r010",
+      "category": "symptoms",
+      "triggers": ["tête", "migraine", "céphalée", "maux de tête"],
+      "message": "Les céphalées peuvent avoir différentes origines. Sont-elles pulsatiles ? Accompagnées de nausées ou de sensibilité à la lumière ? Ces informations aideront notre équipe à établir un diagnostic."
+    },
+    {
+      "id": "r011",
+      "category": "symptoms",
+      "triggers": ["toux", "rhume", "grippe", "enrhumé", "nez"],
+      "message": "Une toux persistante ou des symptômes grippaux méritent attention. Depuis combien de jours avez-vous ces symptômes ? Si la toux dure plus de 3 semaines, une consultation s'impose."
+    },
+    {
+      "id": "r012",
+      "category": "symptoms",
+      "triggers": ["ventre", "abdomen", "estomac", "nausée", "vomissement", "digestion"],
+      "message": "Les douleurs abdominales peuvent avoir de nombreuses causes. Sont-elles localisées ou diffuses ? Accompagnées de fièvre ou de troubles du transit ? Je vous recommande une consultation rapide avec notre gastro-entérologue."
+    },
+    {
+      "id": "r013",
+      "category": "symptoms",
+      "triggers": ["dos", "lombalgie", "colonne", "vertèbre"],
+      "message": "Les douleurs dorsales sont fréquentes. Sont-elles apparues suite à un effort ou progressivement ? Notre service de kinésithérapie et rhumatologie peut vous accompagner. Souhaitez-vous prendre rendez-vous ?"
+    },
+    {
+      "id": "r014",
+      "category": "emergency",
+      "triggers": ["urgence", "urgent", "douleur thoracique", "coeur", "infarctus"],
+      "message": " ALERTE : Si vous ressentez une douleur thoracique intense, appelez immédiatement le 15 (SAMU) ou le 112. Ne patientez pas. Je transfère votre signalement à l'équipe des urgences NeoCare."
+    },
+    {
+      "id": "r015",
+      "category": "emergency",
+      "triggers": ["accident", "chute", "blessure", "saignement", "hémorragie"],
+      "message": " En cas de blessure grave ou d'hémorragie, appelez immédiatement le 15 ou le 112. Restez calme, ne bougez pas le blessé si vous suspectez un traumatisme. Les urgences NeoCare sont également disponibles 24h/24."
+    },
+    {
+      "id": "r016",
+      "category": "emergency",
+      "triggers": ["avc", "paralysie", "trouble parole", "visage", "perte conscience"],
+      "message": " Ces symptômes peuvent indiquer un AVC. Appelez le 15 IMMÉDIATEMENT. Pensez au test FAST : Face (visage asymétrique), Arms (bras qui tombe), Speech (parole difficile), Time (appeler de suite). Chaque minute compte."
+    },
+    {
+      "id": "r017",
+      "category": "results",
+      "triggers": ["résultats", "analyses", "bilan", "examen"],
+      "message": "Vos résultats d'analyses sont généralement disponibles sous 48 à 72 heures sur votre espace patient NeoCare. Souhaitez-vous que je vous envoie une notification dès qu'ils sont en ligne ?"
+    },
+    {
+      "id": "r018",
+      "category": "results",
+      "triggers": ["radio", "scanner", "irm", "imagerie", "échographie"],
+      "message": "Les résultats d'imagerie médicale sont interprétés par notre radiologue et mis à disposition dans votre dossier patient sous 3 à 5 jours ouvrables. Le médecin référent vous contactera pour en discuter."
+    },
+    {
+      "id": "r019",
+      "category": "results",
+      "triggers": ["prise de sang", "glycémie", "cholestérol", "numération"],
+      "message": "Vos résultats de prise de sang sont disponibles sur votre espace patient sous 24 à 48h. Votre médecin référent les analysera et vous contactera si un suivi est nécessaire."
+    },
+    {
+      "id": "r020",
+      "category": "medication",
+      "triggers": ["médicament", "ordonnance", "prescription", "traitement"],
+      "message": "Pour tout renouvellement d'ordonnance, veuillez vous connecter à votre espace patient ou contacter directement votre médecin référent. Je ne suis pas autorisée à prescrire des médicaments."
+    },
+    {
+      "id": "r021",
+      "category": "medication",
+      "triggers": ["allergie", "allergique", "intolérance"],
+      "message": "Il est très important de noter vos allergies dans votre dossier médical. Souhaitez-vous que je transmette cette information à l'équipe soignante de NeoCare pour mise à jour de votre profil ?"
+    },
+    {
+      "id": "r022",
+      "category": "medication",
+      "triggers": ["effet secondaire", "effets indésirables", "réaction", "contre-indication"],
+      "message": "Les effets secondaires d'un médicament doivent être signalés à votre médecin. Si vous ressentez une réaction grave (gonflement, difficultés respiratoires), consultez en urgence. Souhaitez-vous contacter votre médecin référent ?"
+    },
+    {
+      "id": "r023",
+      "category": "medication",
+      "triggers": ["vitamines", "complément", "supplément", "nutrition"],
+      "message": "Les compléments alimentaires peuvent interagir avec certains traitements. Je vous recommande d'en parler à votre médecin avant d'en prendre. Notre nutritionniste chez NeoCare peut aussi vous conseiller."
+    },
+    {
+      "id": "r024",
+      "category": "information",
+      "triggers": ["horaires", "ouverture", "heure", "fermeture"],
+      "message": "La clinique NeoCare Medical Hub est ouverte 24h/24, 7j/7 pour les urgences. Les consultations programmées se tiennent du lundi au vendredi de 08h00 à 19h00, et le samedi de 09h00 à 13h00."
+    },
+    {
+      "id": "r025",
+      "category": "information",
+      "triggers": ["adresse", "localisation", "où", "accès", "itinéraire", "chemin"],
+      "message": "NeoCare Medical Hub est situé au 42 Avenue de la Science, NeoDistrict. Accessible par le Métro Ligne 7 (station BioTech) ou le BioTram T3. Parking intelligent disponible sous le bâtiment."
+    },
+    {
+      "id": "r026",
+      "category": "information",
+      "triggers": ["tarif", "prix", "coût", "remboursement", "assurance", "mutuelle"],
+      "message": "Nos tarifs varient selon les actes médicaux. La plupart des consultations sont prises en charge par l'Assurance Maladie. Pour plus de détails, notre service administratif est joignable au 0800-NEOCARE."
+    },
+    {
+      "id": "r027",
+      "category": "information",
+      "triggers": ["parking", "voiture", "stationnement"],
+      "message": "NeoCare dispose d'un parking intelligent sous le bâtiment avec 200 places. Les 2 premières heures sont offertes pour tout patient consultant. Accès par la rampe Avenue de la Science."
+    },
+    {
+      "id": "r028",
+      "category": "information",
+      "triggers": ["téléphone", "contact", "numéro", "appeler", "joindre"],
+      "message": "Vous pouvez contacter NeoCare Medical Hub au 0800-NEOCARE (gratuit, 24h/24). Pour les urgences : composez le 15 ou le 112. Email : contact@neocare-hub.med"
+    },
+    {
+      "id": "r029",
+      "category": "information",
+      "triggers": ["spécialiste", "spécialités", "services", "département", "unité"],
+      "message": "NeoCare propose : Médecine générale, Cardiologie, Neurologie, Pédiatrie, Gynécologie, Orthopédie, Dermatologie, Psychiatrie, Nutrition, Kinésithérapie et bien d'autres. Quel service vous intéresse ?"
+    },
+    {
+      "id": "r030",
+      "category": "information",
+      "triggers": ["wifi", "internet", "connexion", "réseau"],
+      "message": "NeoCare offre le WiFi gratuit à tous ses patients et visiteurs. Réseau : NeoGuest, mot de passe disponible à l'accueil. La connexion est sécurisée et cryptée."
+    },
+    {
+      "id": "r031",
+      "category": "general",
+      "triggers": [],
+      "message": "Je suis ARIA, votre assistante NeoCare. Je peux vous aider avec : les rendez-vous, les résultats d'examens, les informations sur la clinique, ou orienter votre question vers le bon service médical."
+    },
+    {
+      "id": "r032",
+      "category": "general",
+      "triggers": [],
+      "message": "Je n'ai pas bien compris votre demande. Pourriez-vous la reformuler ? Vous pouvez aussi me demander de l'aide pour un rendez-vous, des résultats, ou des informations sur NeoCare."
+    },
+    {
+      "id": "r033",
+      "category": "general",
+      "triggers": [],
+      "message": "Votre demande a été enregistrée. Un membre de notre équipe médicale la traitera dans les plus brefs délais. Y a-t-il autre chose pour laquelle je peux vous assister ?"
+    },
+    {
+      "id": "r034",
+      "category": "wellbeing",
+      "triggers": ["stress", "anxiété", "anxieux", "panique", "angoisse", "anxieuse"],
+      "message": "Je comprends votre inquiétude. Respirez profondément : inspirez 4 secondes, bloquez 4 secondes, expirez 4 secondes. Si cette anxiété persiste, je vous recommande une consultation avec l'un de nos psychologues de NeoCare."
+    },
+    {
+      "id": "r035",
+      "category": "wellbeing",
+      "triggers": ["fatigue", "épuisé", "dormir", "sommeil", "insomnie"],
+      "message": "La fatigue chronique peut signaler différentes conditions. Dormez-vous moins de 7h par nuit ? Des examens simples peuvent en identifier la cause. Voulez-vous prendre rendez-vous avec notre spécialiste du sommeil ?"
+    },
+    {
+      "id": "r036",
+      "category": "wellbeing",
+      "triggers": ["dépression", "déprimé", "triste", "moral", "humeur"],
+      "message": "Votre bien-être mental est une priorité chez NeoCare. Nos psychologues et psychiatres sont là pour vous accompagner en toute confidentialité. Souhaitez-vous une prise de rendez-vous avec notre équipe de santé mentale ?"
+    },
+    {
+      "id": "r037",
+      "category": "wellbeing",
+      "triggers": ["poids", "obésité", "régime", "maigrir", "grossir", "nutrition"],
+      "message": "Notre équipe de nutrition et diététique chez NeoCare peut vous accompagner dans votre parcours santé. Un bilan nutritionnel complet est disponible sur rendez-vous. Souhaitez-vous en savoir plus ?"
+    },
+    {
+      "id": "r038",
+      "category": "wellbeing",
+      "triggers": ["sport", "activité physique", "exercice", "rééducation"],
+      "message": "L'activité physique est essentielle à votre santé. Notre service de kinésithérapie et médecine sportive peut vous établir un programme personnalisé. Voulez-vous prendre rendez-vous ?"
+    },
+    {
+      "id": "r039",
+      "category": "farewell",
+      "triggers": ["merci", "au revoir", "bye", "bonne journée", "à bientôt", "adieu", "ciao"],
+      "message": "Merci d'avoir contacté ARIA chez NeoCare Medical Hub. Prenez soin de vous et n'hésitez pas à revenir. Bonne journée !"
+    },
+    {
+      "id": "r040",
+      "category": "farewell",
+      "triggers": ["parfait", "super", "excellent", "génial", "top", "bravo"],
+      "message": "C'est avec plaisir ! N'oubliez pas : votre santé est notre priorité. L'équipe NeoCare est toujours là pour vous. À très bientôt !"
+    }
+  ],
+  "defaultResponses": [
+    "Je n'ai pas toutes les informations pour répondre à cela, mais notre équipe médicale sera ravie de vous aider. Souhaitez-vous être mis en relation avec un professionnel de santé ?",
+    "Cette question nécessite l'expertise de notre équipe médicale. Puis-je planifier un rappel par l'un de nos agents ?",
+    "Je suis en train d'analyser votre demande... Pour des informations médicales précises, je vous recommande de consulter directement un médecin de NeoCare.",
+    "Votre question est importante. Pour vous donner une réponse précise et adaptée, je vous invite à consulter notre équipe médicale. Souhaitez-vous prendre rendez-vous ?",
+    "Je transmets votre message à l'équipe concernée. En attendant, y a-t-il autre chose avec laquelle je peux vous aider ?"
+  ],
+  "typingDelay": {
+    "min": 1000,
+    "max": 2500
+  }
+}
